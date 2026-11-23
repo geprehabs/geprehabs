@@ -1,0 +1,11 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co https://wa.me; frame-ancestors 'self'; base-uri 'self'; object-src 'none'
+  # HSTS: Netlify already serves Strict-Transport-Security on geprehab.netlify.app (verified live).
+  # Do not add includeSubDomains/preload here; revisit only when a custom domain is connected.
+
+
