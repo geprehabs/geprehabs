@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://geprehab.netlify.app/sitemap.xml
+Sitemap: https://www.geprehabs.com/sitemap.xml
